@@ -1,0 +1,10 @@
+{
+  "appId": "com.familyring.app",
+  "appName": "FamilyRing",
+  "webDir": "www",
+  "server": {
+    "url": "https://familyring-server-production-49d52362.up.railway.app/app",
+    "cleartext": false,
+    "allowNavigation": ["familyring-server-production-49d52362.up.railway.app"]
+  }
+}
